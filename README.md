@@ -81,6 +81,8 @@ Those are the most each tester gets. They often finish sooner.
 
 **On your own computer** the computer must stay on and awake until it's done. If they're using a virtual phone, leave it alone.
 
+**Approvals:** if Claude Code asks you to approve each command, a run stops at the first approval and waits until you answer, even in a cloud chat you've closed. Before you leave, start the run in a mode that doesn't keep asking (such as auto mode, if you have it), or stay for the first few approvals.
+
 ## Cloud chat or your own computer?
 
 | What you're testing | Cloud chat | Your own computer |
