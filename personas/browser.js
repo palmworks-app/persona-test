@@ -21,8 +21,10 @@ const { chromium } = require("playwright");
 const fs = require("fs");
 const path = require("path");
 
-const target = process.argv[2];
-if (!target) { console.error("Usage: node browser.js <file:// or web address you were given>"); process.exit(1); }
+let target = process.argv[2];
+if (!target) { console.error("Usage: node browser.js <file path, file:// or web address you were given>"); process.exit(1); }
+// A plain file path (such as /home/me/app/index.html) is turned into a file:// address.
+if (!/^[a-z][a-z0-9+.-]*:/i.test(target) || /^[a-z]:[\\/]/i.test(target)) target = require("url").pathToFileURL(path.resolve(target)).href;
 const work = __dirname;
 const isFile = target.startsWith("file:");
 const host = isFile ? null : new URL(target).host;
