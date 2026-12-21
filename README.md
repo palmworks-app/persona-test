@@ -132,3 +132,7 @@ Copy `personas/TEMPLATE.md` into your project's `.claude/agents/` folder and fil
 ## Try it on a practice app
 
 `trap-test/` has Pint Club, a small made-up app full of bugs and traps, for seeing Gaz at work. See [trap-test/README.md](trap-test/README.md).
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
