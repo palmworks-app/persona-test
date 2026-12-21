@@ -1,0 +1,11 @@
+{
+  "name": "persona-test",
+  "owner": { "name": "PalmWorks" },
+  "plugins": [
+    {
+      "name": "persona-test",
+      "source": "./",
+      "description": "Five tester personas who test your app their own way, safely, and hand back one plain report."
+    }
+  ]
+}
