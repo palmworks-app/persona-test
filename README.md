@@ -33,6 +33,13 @@ Then, once, in the folder you'll test from:
 
 It checks what this machine can do, asks you a couple of questions (cloud chat or your own computer, and what you'll mostly test), offers to install a test browser (about 150 MB, one time) and tells you what you can test here.
 
+## Updating
+
+Your copy doesn't update by itself unless you turn that on. Either:
+
+- turn on auto-update once: `/plugin`, then Marketplaces, then persona-test, then enable auto-update; or
+- update when you choose: `/plugin marketplace update persona-test`. If the new version doesn't show up, run `/plugin install persona-test@persona-test` again.
+
 ## Run a test
 
 ```
