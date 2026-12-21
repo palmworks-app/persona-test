@@ -1,6 +1,11 @@
 {
   "name": "persona-test",
-  "owner": { "name": "PalmWorks" },
+  "owner": {
+    "name": "PalmWorks"
+  },
+  "metadata": {
+    "description": "Five made-up tester personas that use your app like real people and write you a report."
+  },
   "plugins": [
     {
       "name": "persona-test",
